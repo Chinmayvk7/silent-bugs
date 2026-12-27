@@ -28,7 +28,8 @@ def questions(name):
     return sum(1 for _ in open(path, encoding="utf-8")) if path.exists() else 0
 
 
-lost = {}
+LIMITS = (4096, 8192, 12288, 16384)
+lost, kept = {}, {cap: [] for cap in LIMITS}
 for name, model in json.load(open("models.json")).items():
     mine = [r for r in rows if r["repo"] == model["repo"]]
     if not mine:
@@ -40,8 +41,13 @@ for name, model in json.load(open("models.json")).items():
     lost[name] = sum(r["outcome"] in LOST for r in mine) / len(mine)
     print(f"  {'FINISHED, AND THE PROGRAM LOADS':<31} {share(1 - lost[name], 1)}   <- Gate 1 needs 80%")
     print(f"  tokens per answer: middle {st.median(tokens):.0f}, average {st.mean(tokens):.0f}, longest {tokens[-1]}")
-    for cap in (4096, 8192, 12288, 16384):
-        print(f"  would finish within {cap:>5} tokens  {share(sum(r['finished'] and r['tokens'] <= cap for r in mine), len(mine))}")
+    unfinished = sum(r["tokens"] for r in mine if not r["finished"])
+    print(f"  tokens spent on answers that never finished {share(unfinished, sum(tokens))}")
+    ends = [r["tokens"] for r in mine if r["finished"]]  # how long the finished answers are
+    for cap in LIMITS:
+        kept[cap].append(sum(t <= cap for t in ends) / max(1, len(ends)))
+        cost = sum(min(t, cap) for t in tokens) / sum(tokens)
+        print(f"  with a limit of {cap:>5} tokens: keeps {share(kept[cap][-1], 1)} of the finished answers, costs {share(cost, 1)} of this run")
     info = speed.get(name)
     if info:
         per_second = info["tokens"] / max(1, info["answer_seconds"])
@@ -56,4 +62,7 @@ print("\nGATE 1:", "PASS" if good else "FAIL. Do not start the big run. Read the
 if len(lost) == 2 and abs(lost["base"] - lost["rl"]) > 0.1:
     print(f"CAREFUL: we lose {100 * lost['base']:.0f}% of the base answers and {100 * lost['rl']:.0f}% of the RL answers. "
           "More than 10 points apart is not a fair comparison. Look at the reasons first.")
+if len(lost) == 2:  # the rule was fixed before the first run: the smallest limit that keeps 95% for BOTH models
+    limit = next((cap for cap in LIMITS if min(kept[cap]) >= 0.95), LIMITS[-1])
+    print(f"LENGTH LIMIT for the next runs, the same for both models: --max-tokens {limit}")
 print("'silent bug' is a raw label here: some of these tests may be wrong. We clean the labels before we count anything.")

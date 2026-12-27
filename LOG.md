@@ -2,6 +2,18 @@
 
 One entry a day, newest on top. Three lines are enough.
 
+## Day 4
+- Did:
+- Broke, and how I fixed it:
+- Next:
+- Decided, and why: made the GPU runs cheaper before the first one. No answer had been seen, and nothing here changes what the models are asked.
+  - Reserve 2 processor cores and 16 GiB instead of 4 and 32. We pay for them, and the GPU does the work.
+  - One trial with a limit of 16,384 tokens instead of two (4,096 first). The long one also shows what a shorter limit would do.
+  - `gate1.py` prints the length limit for round 1. The rule is older than any answer: the smallest limit that keeps 95% of the finished
+    answers of both models.
+  - Big runs may use an H200. Both models always run on the same kind of GPU.
+  - Not done, because it would change the answers: compressed models, "be brief" in the prompt, a shorter limit for one model only.
+
 ## Day 3
 - Did:
 - Broke, and how I fixed it:

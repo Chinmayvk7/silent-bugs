@@ -13,9 +13,11 @@ from pathlib import Path
 
 import modal
 
-# Price per second from modal.com/pricing (Dec 23, 2026): GPU + 4 processor cores + 32 GiB of memory
-GPUS = {"A100-80GB": 0.000747, "A100-40GB": 0.000608, "H100": 0.001192, "L40S": 0.000553, "A10": 0.000275}
-CPU_AND_MEMORY = 4 * 0.0000131 + 32 * 0.00000222
+# Price per second from modal.com/pricing (Dec 27, 2026). H200 costs almost twice as much as the A100 but should be more than
+# twice as fast when it is full, so it is for the big runs. Always the same GPU for both models.
+GPUS = {"A100-80GB": 0.000747, "H200": 0.001386, "B200": 0.002081, "H100": 0.001192, "L40S": 0.000553}
+CORES, MEMORY = 2, 16  # we pay for what we reserve, or for what we use if that is more. So reserve little
+CPU_AND_MEMORY = CORES * 0.0000131 + MEMORY * 0.00000222
 
 app = modal.App("silent-bugs")
 disk = modal.Volume.from_name("silent-bugs", create_if_missing=True)  # a cloud folder that stays after the run
@@ -28,7 +30,7 @@ image = (
 )
 
 
-@app.function(image=image, gpu="A100-80GB", cpu=4, memory=32 * 1024, volumes={"/disk": disk},
+@app.function(image=image, gpu="A100-80GB", cpu=CORES, memory=MEMORY * 1024, volumes={"/disk": disk},
               timeout=60 * 60, retries=0, scaledown_window=2)  # if Modal takes the machine away, it starts again by itself
 def ask(name, model, tasks, run, n, max_tokens, minutes):
     import worker
@@ -62,7 +64,7 @@ def fetch(run, name):
 
 @app.local_entrypoint()
 def main(run: str = "trial", models: str = "base,rl", n: int = 4, max_tokens: int = 16384, gpu: str = "A100-80GB",
-         tasks: str = "", minutes: int = 30, limit: int = 0, only: str = ""):
+         tasks: str = "", minutes: int = 45, limit: int = 0, only: str = ""):
     known = json.load(open("models.json"))
     if only == "download":
         return print(*download.map([known[name] for name in models.split(",")]), sep="\n")
