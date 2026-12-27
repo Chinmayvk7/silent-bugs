@@ -1,0 +1,501 @@
+id,from
+leetcode/roman-to-integer,first draw
+leetcode/combination-sum-ii,first draw
+leetcode/spiral-matrix,first draw
+leetcode/insert-interval,first draw
+leetcode/minimum-path-sum,first draw
+leetcode/validate-binary-search-tree,first draw
+leetcode/same-tree,first draw
+leetcode/path-sum-ii,first draw
+leetcode/pascals-triangle,first draw
+leetcode/single-number,first draw
+leetcode/binary-tree-upside-down,first draw
+leetcode/binary-tree-right-side-view,first draw
+leetcode/invert-binary-tree,first draw
+leetcode/count-univalue-subtrees,first draw
+leetcode/meeting-rooms-ii,first draw
+leetcode/missing-number,first draw
+leetcode/maximum-size-subarray-sum-equals-k,first draw
+leetcode/increasing-triplet-subsequence,first draw
+leetcode/sort-transformed-array,first draw
+leetcode/guess-number-higher-or-lower-ii,first draw
+leetcode/longest-substring-with-at-least-k-repeating-characters,first draw
+leetcode/remove-k-digits,first draw
+leetcode/convert-a-number-to-hexadecimal,first draw
+leetcode/third-maximum-number,first draw
+leetcode/valid-word-square,first draw
+leetcode/4sum-ii,first draw
+leetcode/heaters,first draw
+leetcode/find-permutation,first draw
+leetcode/the-maze-ii,first draw
+leetcode/lonely-pixel-i,first draw
+leetcode/k-diff-pairs-in-an-array,first draw
+leetcode/complex-number-multiplication,first draw
+leetcode/boundary-of-binary-tree,first draw
+leetcode/array-nesting,first draw
+leetcode/range-addition-ii,first draw
+leetcode/minimum-factorization,first draw
+leetcode/trim-a-binary-search-tree,first draw
+leetcode/second-minimum-node-in-a-binary-tree,first draw
+leetcode/partition-to-k-equal-sum-subsets,first draw
+leetcode/binary-search,first draw
+leetcode/1-bit-and-2-bit-characters,first draw
+leetcode/asteroid-collision,first draw
+leetcode/shortest-completing-word,first draw
+leetcode/prime-number-of-set-bits-in-binary-representation,first draw
+leetcode/partition-labels,first draw
+leetcode/cheapest-flights-within-k-stops,first draw
+leetcode/rotated-digits,first draw
+leetcode/expressive-words,first draw
+leetcode/card-flipping-game,first draw
+leetcode/binary-trees-with-factors,first draw
+leetcode/positions-of-large-groups,first draw
+leetcode/backspace-string-compare,first draw
+leetcode/buddy-strings,first draw
+leetcode/score-after-flipping-matrix,first draw
+leetcode/walking-robot-simulation,first draw
+leetcode/spiral-matrix-iii,first draw
+leetcode/snakes-and-ladders,first draw
+leetcode/range-sum-of-bst,first draw
+leetcode/validate-stack-sequences,first draw
+leetcode/most-stones-removed-with-same-row-or-column,first draw
+leetcode/array-of-doubled-pairs,first draw
+leetcode/subarray-sums-divisible-by-k,first draw
+leetcode/distribute-coins-in-binary-tree,first draw
+leetcode/find-the-town-judge,first draw
+leetcode/maximum-binary-tree-ii,first draw
+leetcode/clumsy-factorial,first draw
+leetcode/partition-array-into-three-parts-with-equal-sum,first draw
+leetcode/best-sightseeing-pair,first draw
+leetcode/coloring-a-border,first draw
+leetcode/binary-search-tree-to-greater-sum-tree,first draw
+leetcode/moving-stones-until-consecutive-ii,first draw
+leetcode/robot-bounded-in-circle,first draw
+leetcode/confusing-number,first draw
+leetcode/minimize-rounding-error-to-meet-target,first draw
+leetcode/all-paths-from-source-lead-to-destination,first draw
+leetcode/insufficient-nodes-in-root-to-leaf-paths,first draw
+leetcode/sum-of-digits-in-the-minimum-number,first draw
+leetcode/find-k-length-substrings-with-no-repeated-characters,first draw
+leetcode/number-of-days-in-a-month,first draw
+leetcode/largest-unique-number,first draw
+leetcode/stone-game-ii,first draw
+leetcode/k-concatenation-maximum-sum,first draw
+leetcode/array-transformation,first draw
+leetcode/tree-diameter,first draw
+leetcode/number-of-closed-islands,first draw
+leetcode/shift-2d-grid,first draw
+leetcode/sequential-digits,first draw
+leetcode/maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold,first draw
+leetcode/replace-elements-with-greatest-element-on-right-side,first draw
+leetcode/jump-game-iii,first draw
+leetcode/matrix-block-sum,first draw
+leetcode/number-of-steps-to-reduce-a-number-to-zero,first draw
+leetcode/check-if-n-and-its-double-exist,first draw
+leetcode/four-divisors,first draw
+leetcode/consecutive-characters,first draw
+leetcode/path-crossing,first draw
+leetcode/count-submatrices-with-all-ones,first draw
+leetcode/number-of-substrings-with-only-1s,first draw
+leetcode/number-of-nodes-in-the-sub-tree-with-the-same-label,first draw
+leetcode/kth-missing-positive-number,first draw
+leetcode/three-consecutive-odds,first draw
+leetcode/minimum-operations-to-make-array-equal,first draw
+leetcode/thousand-separator,first draw
+leetcode/detect-cycles-in-2d-grid,first draw
+leetcode/most-visited-sector-in-a-circular-track,first draw
+leetcode/matrix-diagonal-sum,first draw
+leetcode/min-cost-to-connect-all-points,first draw
+leetcode/maximum-non-negative-product-in-a-matrix,first draw
+leetcode/maximum-profit-of-operating-a-centennial-wheel,first draw
+leetcode/alert-using-same-key-card-three-or-more-times-in-a-one-hour-period,first draw
+leetcode/special-array-with-x-elements-greater-than-or-equal-x,first draw
+leetcode/slowest-key,first draw
+leetcode/minimum-deletions-to-make-character-frequencies-unique,first draw
+leetcode/minimum-operations-to-reduce-x-to-zero,first draw
+leetcode/count-the-number-of-consistent-strings,first draw
+leetcode/sum-of-absolute-differences-in-a-sorted-array,first draw
+leetcode/stone-game-vii,first draw
+leetcode/reformat-phone-number,first draw
+leetcode/maximum-binary-string-after-change,first draw
+leetcode/maximum-score-from-removing-substrings,first draw
+leetcode/can-you-eat-your-favorite-candy-on-your-favorite-day,first draw
+leetcode/maximum-absolute-sum-of-any-subarray,first draw
+leetcode/check-if-array-is-sorted-and-rotated,first draw
+leetcode/buildings-with-an-ocean-view,first draw
+leetcode/longest-nice-substring,first draw
+leetcode/equal-sum-arrays-with-minimum-number-of-operations,first draw
+leetcode/check-if-number-is-a-sum-of-powers-of-three,first draw
+leetcode/check-if-binary-string-has-at-most-one-segment-of-ones,first draw
+leetcode/number-of-restricted-paths-from-first-to-last-node,first draw
+leetcode/check-if-one-string-swap-can-make-strings-equal,first draw
+leetcode/determine-color-of-a-chessboard-square,first draw
+leetcode/count-nice-pairs-in-an-array,first draw
+leetcode/queries-on-number-of-points-inside-a-circle,first draw
+leetcode/check-if-the-sentence-is-pangram,first draw
+leetcode/splitting-a-string-into-descending-consecutive-values,first draw
+leetcode/maximum-population-year,first draw
+leetcode/check-if-word-equals-summation-of-two-words,first draw
+leetcode/process-tasks-using-servers,first draw
+leetcode/egg-drop-with-2-eggs-and-n-floors,first draw
+leetcode/determine-whether-matrix-can-be-obtained-by-rotation,first draw
+leetcode/reduction-operations-to-make-the-array-elements-equal,first draw
+leetcode/redistribute-characters-to-make-all-strings-equal,first draw
+leetcode/count-sub-islands,first draw
+leetcode/kth-smallest-subarray-sum,first draw
+leetcode/sum-game,first draw
+leetcode/sum-of-digits-of-string-after-convert,first draw
+leetcode/maximum-number-of-weeks-for-which-you-can-work,first draw
+leetcode/count-nodes-equal-to-sum-of-descendants,first draw
+leetcode/widest-pair-of-indices-with-equal-range-sum,first draw
+leetcode/sum-of-beauty-in-the-array,first draw
+leetcode/check-if-word-can-be-placed-in-crossword,first draw
+leetcode/minimum-operations-to-make-a-uni-value-grid,first draw
+leetcode/remove-colored-pieces-if-both-neighbors-are-the-same-color,first draw
+leetcode/the-time-when-the-network-becomes-idle,first draw
+leetcode/plates-between-candles,first draw
+leetcode/smallest-index-with-equal-value,first draw
+leetcode/paths-in-maze-that-lead-to-same-room,first draw
+leetcode/watering-plants,first draw
+leetcode/finding-3-digit-even-numbers,first draw
+leetcode/sum-of-subarray-ranges,first draw
+leetcode/watering-plants-ii,first draw
+leetcode/find-first-palindromic-string-in-the-array,first draw
+leetcode/number-of-smooth-descent-periods-of-a-stock,first draw
+leetcode/elements-in-array-after-removing-and-replacing-elements,first draw
+leetcode/minimum-swaps-to-group-all-1s-together-ii,first draw
+leetcode/minimum-moves-to-reach-target-score,first draw
+leetcode/minimum-cost-of-buying-candies-with-discount,first draw
+leetcode/keep-multiplying-found-values-by-two,first draw
+leetcode/count-equal-and-divisible-pairs-in-an-array,first draw
+leetcode/find-three-consecutive-integers-that-sum-to-a-given-number,first draw
+leetcode/create-binary-tree-from-descriptions,first draw
+leetcode/minimum-operations-to-halve-array-sum,first draw
+leetcode/find-palindrome-with-fixed-length,first draw
+leetcode/minimum-number-of-operations-to-convert-time,first draw
+leetcode/maximum-candies-allocated-to-k-children,first draw
+leetcode/count-positions-on-street-with-required-brightness,first draw
+leetcode/calculate-digit-sum-of-a-string,first draw
+leetcode/intersection-of-multiple-arrays,first draw
+leetcode/rearrange-characters-to-make-target-string,first draw
+leetcode/replace-elements-in-an-array,first draw
+leetcode/jump-game-viii,first draw
+leetcode/longest-binary-subsequence-less-than-or-equal-to-k,first draw
+leetcode/count-unreachable-pairs-of-nodes-in-an-undirected-graph,first draw
+leetcode/check-if-matrix-is-x-matrix,first draw
+leetcode/find-minimum-time-to-finish-all-jobs-ii,first draw
+leetcode/move-pieces-to-obtain-a-string,first draw
+leetcode/max-sum-of-a-pair-with-equal-sum-of-digits,first draw
+leetcode/best-poker-hand,first draw
+leetcode/number-of-zero-filled-subarrays,first draw
+leetcode/equal-row-and-column-pairs,first draw
+leetcode/node-with-highest-edge-score,first draw
+leetcode/minimum-recolors-to-get-k-consecutive-black-blocks,first draw
+leetcode/time-needed-to-rearrange-a-binary-string,first draw
+leetcode/largest-palindromic-number,first draw
+leetcode/removing-stars-from-a-string,first draw
+leetcode/number-of-ways-to-reach-a-position-after-exactly-k-steps,first draw
+leetcode/count-days-spent-together,first draw
+leetcode/smallest-subarrays-with-maximum-bitwise-or,first draw
+leetcode/closest-fair-integer,first draw
+leetcode/the-employee-that-worked-on-the-longest-task,first draw
+leetcode/largest-positive-integer-that-exists-with-its-negative,first draw
+leetcode/number-of-subarrays-with-gcd-equal-to-k,first draw
+leetcode/apply-operations-to-an-array,first draw
+leetcode/minimum-cost-to-buy-apples,first draw
+leetcode/maximum-value-of-a-string-in-an-array,first draw
+leetcode/frog-jump-ii,first draw
+leetcode/bitwise-or-of-all-subsequence-sums,first draw
+leetcode/make-number-of-distinct-characters-equal,first draw
+leetcode/minimum-common-value,first draw
+leetcode/sort-the-students-by-their-kth-score,first draw
+leetcode/minimum-operations-to-reduce-an-integer-to-0,first draw
+leetcode/kth-largest-sum-in-a-binary-tree,first draw
+leetcode/minimum-time-to-repair-cars,first draw
+leetcode/number-of-even-and-odd-bits,first draw
+leetcode/minimum-operations-to-make-all-array-elements-equal,first draw
+leetcode/count-the-number-of-k-free-subsets,first draw
+leetcode/find-maximal-uncovered-ranges,first draw
+leetcode/determine-the-winner-of-a-bowling-game,first draw
+leetcode/number-of-senior-citizens,first draw
+leetcode/maximum-number-of-moves-in-a-grid,first draw
+leetcode/find-the-punishment-number-of-an-integer,first draw
+leetcode/extra-characters-in-a-string,first draw
+leetcode/sum-of-matrix-after-queries,first draw
+leetcode/collecting-chocolates,first draw
+leetcode/partition-string-into-minimum-beautiful-substrings,first draw
+leetcode/number-of-black-blocks,first draw
+leetcode/check-if-array-is-good,first draw
+leetcode/sort-vowels-in-a-string,first draw
+leetcode/shortest-string-that-contains-three-strings,first draw
+leetcode/check-if-a-string-is-an-acronym-of-words,first draw
+leetcode/smallest-number-with-given-digit-product,first draw
+leetcode/points-that-intersect-with-cars,first draw
+leetcode/count-pairs-of-points-with-distance-k,first draw
+leetcode/maximum-length-of-semi-decreasing-subarrays,first draw
+leetcode/minimum-sum-of-mountain-triplets-ii,first draw
+leetcode/length-of-the-longest-subsequence-that-sums-to-target,first draw
+leetcode/distribute-candies-among-children-ii,first draw
+leetcode/maximum-xor-product,first draw
+leetcode/remove-adjacent-almost-equal-characters,first draw
+leetcode/number-of-divisible-triplet-sums,first draw
+leetcode/minimum-number-game,first draw
+leetcode/check-if-bitwise-or-has-trailing-zeros,first draw
+leetcode/maximum-area-of-longest-diagonal-rectangle,first draw
+leetcode/divide-an-array-into-subarrays-with-minimum-cost-i,first draw
+leetcode/minimize-length-of-array-using-operations,first draw
+leetcode/apply-operations-to-make-string-empty,first draw
+leetcode/find-the-length-of-the-longest-common-prefix,first draw
+leetcode/split-the-array,first draw
+leetcode/minimum-deletions-to-make-string-k-special,first draw
+leetcode/maximum-number-of-potholes-that-can-be-fixed,first draw
+leetcode/minimum-number-of-operations-to-satisfy-conditions,first draw
+leetcode/permutation-difference-between-two-strings,first draw
+leetcode/taking-maximum-energy-from-the-mystic-dungeon,first draw
+leetcode/maximum-difference-score-in-a-grid,first draw
+leetcode/sum-of-digit-differences-of-all-pairs,first draw
+leetcode/find-the-number-of-good-pairs-ii,first draw
+leetcode/count-days-without-meetings,first draw
+leetcode/clear-digits,first draw
+leetcode/maximum-total-reward-using-operations-i,first draw
+leetcode/the-number-of-ways-to-make-the-sum,first draw
+leetcode/count-triplets-with-even-xor-set-bits-i,first draw
+leetcode/number-of-bit-changes-to-make-two-integers-equal,first draw
+leetcode/vowels-game-in-a-string,first draw
+leetcode/minimum-number-of-flips-to-make-binary-grid-palindromic-ii,first draw
+leetcode/find-the-power-of-k-size-subarrays-i,first draw
+leetcode/find-the-power-of-k-size-subarrays-ii,first draw
+leetcode/count-substrings-that-satisfy-k-constraint-i,first draw
+leetcode/k-th-nearest-obstacle-queries,first draw
+leetcode/report-spam-message,first draw
+leetcode/count-of-substrings-containing-every-vowel-and-k-consonants-ii,first draw
+leetcode/find-x-sum-of-all-k-long-subarrays-i,first draw
+leetcode/minimize-connected-groups-by-inserting-interval,first draw
+leetcode/find-the-sequence-of-strings-appeared-on-the-screen,first draw
+leetcode/find-minimum-time-to-reach-last-room-ii,first draw
+leetcode/maximum-sized-array,first draw
+leetcode/smallest-divisible-digit-product-i,first draw
+leetcode/stone-removal-game,first draw
+leetcode/zero-array-transformation-iii,first draw
+leetcode/maximum-number-of-distinct-elements-after-operations,first draw
+leetcode/maximum-subarray-with-equal-products,first draw
+leetcode/find-mirror-score-of-a-string,first draw
+leetcode/maximum-coins-from-k-consecutive-bags,first draw
+leetcode/subsequences-with-a-unique-middle-mode-ii,first draw
+leetcode/zigzag-grid-traversal-with-skip,first draw
+leetcode/maximum-amount-of-money-robot-can-earn,first draw
+leetcode/minimize-the-maximum-edge-weight-of-graph,first draw
+leetcode/count-non-decreasing-subarrays-after-k-operations,first draw
+leetcode/minimum-operations-to-make-subarray-elements-equal,first draw
+leetcode/maximum-difference-between-adjacent-elements-in-a-circular-array,first draw
+leetcode/longest-special-path,first draw
+leetcode/manhattan-distances-of-all-arrangements-of-pieces,first draw
+leetcode/sum-of-variable-length-subarrays,first draw
+leetcode/maximum-and-minimum-sums-of-at-most-size-k-subsequences,first draw
+leetcode/paint-house-iv,first draw
+leetcode/minimum-unlocked-indices-to-sort-nums,first draw
+leetcode/count-partitions-with-even-sum-difference,first draw
+leetcode/count-mentions-per-user,first draw
+leetcode/maximum-frequency-after-subarray-operation,first draw
+leetcode/find-valid-pair-of-adjacent-digits-in-string,first draw
+leetcode/reschedule-meetings-for-maximum-free-time-ii,first draw
+leetcode/minimum-cost-good-caption,first draw
+leetcode/maximum-difference-between-even-and-odd-frequency-i,first draw
+leetcode/maximum-manhattan-distance-after-k-changes,first draw
+leetcode/minimum-increments-for-target-multiples-in-an-array,first draw
+leetcode/sort-matrix-by-diagonals,first draw
+leetcode/assign-elements-to-groups-with-constraints,first draw
+leetcode/count-substrings-divisible-by-last-digit,first draw
+leetcode/maximize-the-minimum-game-score,first draw
+leetcode/maximum-students-on-a-single-bench,first draw
+leetcode/sum-of-good-numbers,first draw
+leetcode/find-special-substring-of-length-k,first draw
+leetcode/eat-pizzas,first draw
+leetcode/select-k-disjoint-special-substrings,first draw
+leetcode/length-of-longest-v-shaped-diagonal-segment,first draw
+leetcode/longest-common-prefix-after-at-most-one-removal,first draw
+leetcode/maximum-coin-collection,first draw
+leetcode/transform-array-by-parity,first draw
+leetcode/find-the-number-of-copy-arrays,first draw
+leetcode/find-minimum-cost-to-remove-array-elements,first draw
+leetcode/permutations-iv,first draw
+leetcode/find-the-largest-almost-missing-integer,first draw
+leetcode/maximize-profit-from-task-assignment,first draw
+leetcode/fruits-into-baskets-ii,first draw
+leetcode/choose-k-elements-with-maximum-sum,first draw
+leetcode/fruits-into-baskets-iii,first draw
+leetcode/maximize-subarrays-after-removing-one-conflicting-pair,first draw
+leetcode/apply-substitutions,first draw
+leetcode/unique-3-digit-even-numbers,first draw
+leetcode/longest-common-prefix-of-k-strings-after-removal,first draw
+leetcode/longest-special-path-ii,first draw
+leetcode/maximum-unique-subarray-sum-after-deletion,first draw
+leetcode/zero-array-transformation-iv,first draw
+leetcode/count-beautiful-numbers,first draw
+leetcode/phone-number-prefix,first draw
+leetcode/maximum-containers-on-a-ship,first draw
+leetcode/properties-graph,first draw
+leetcode/find-the-minimum-amount-of-time-to-brew-potions,first draw
+leetcode/minimum-operations-to-make-array-elements-zero,first draw
+leetcode/maximize-score-after-pair-deletions,first draw
+leetcode/reverse-degree-of-a-string,first draw
+leetcode/maximize-active-section-with-trade-i,first draw
+leetcode/maximize-active-section-with-trade-ii,first draw
+leetcode/minimum-cost-to-reach-every-position,first draw
+leetcode/longest-palindrome-after-substring-concatenation-i,first draw
+leetcode/longest-palindrome-after-substring-concatenation-ii,first draw
+leetcode/minimum-operations-to-make-elements-within-k-subarrays-equal,first draw
+leetcode/smallest-range-i,refill
+leetcode/check-if-there-is-a-valid-partition-for-the-array,refill
+leetcode/number-of-connected-components-in-an-undirected-graph,refill
+leetcode/check-balanced-string,refill
+leetcode/paint-house,refill
+leetcode/maximum-erasure-value,refill
+leetcode/ant-on-the-boundary,refill
+leetcode/minimum-seconds-to-equalize-a-circular-array,refill
+leetcode/convert-the-temperature,refill
+leetcode/partitioning-into-minimum-number-of-deci-binary-numbers,refill
+leetcode/bitwise-xor-of-all-pairings,refill
+leetcode/partition-array-for-maximum-sum,refill
+leetcode/construct-string-with-repeat-limit,refill
+leetcode/beautiful-towers-ii,refill
+leetcode/removing-minimum-and-maximum-from-array,refill
+leetcode/maximum-sum-of-almost-unique-subarray,refill
+leetcode/zero-array-transformation-i,refill
+leetcode/student-attendance-record-i,refill
+leetcode/categorize-box-according-to-criteria,refill
+leetcode/minimum-number-of-arrows-to-burst-balloons,refill
+leetcode/minimum-array-length-after-pair-removals,refill
+leetcode/closest-leaf-in-a-binary-tree,refill
+leetcode/find-the-first-player-to-win-k-games-in-a-row,refill
+leetcode/univalued-binary-tree,refill
+leetcode/find-polygon-with-the-largest-perimeter,refill
+leetcode/minesweeper,refill
+leetcode/minimum-fuel-cost-to-report-to-the-capital,refill
+leetcode/smallest-number-with-all-set-bits,refill
+leetcode/smallest-string-starting-from-leaf,refill
+leetcode/sum-in-a-matrix,refill
+leetcode/check-if-a-number-is-majority-element-in-a-sorted-array,refill
+leetcode/adding-two-negabinary-numbers,refill
+leetcode/closest-dessert-cost,refill
+leetcode/minimum-operations-to-maximize-last-elements-in-arrays,refill
+leetcode/sorting-three-groups,refill
+leetcode/two-sum-less-than-k,refill
+leetcode/successful-pairs-of-spells-and-potions,refill
+leetcode/wiggle-subsequence,refill
+leetcode/minimum-length-of-string-after-operations,refill
+leetcode/find-the-student-that-will-replace-the-chalk,refill
+leetcode/find-the-k-or-of-an-array,refill
+leetcode/number-of-adjacent-elements-with-the-same-color,refill
+leetcode/number-of-unique-flavors-after-sharing-k-candies,refill
+leetcode/make-array-elements-equal-to-zero,refill
+leetcode/kids-with-the-greatest-number-of-candies,refill
+leetcode/maximum-points-inside-the-square,refill
+leetcode/next-greater-element-i,refill
+leetcode/reduce-array-size-to-the-half,refill
+leetcode/maximum-consecutive-floors-without-special-floors,refill
+leetcode/check-completeness-of-a-binary-tree,refill
+leetcode/sort-integers-by-the-power-value,refill
+leetcode/valid-palindrome-ii,refill
+leetcode/count-triplets-with-even-xor-set-bits-ii,refill
+leetcode/minimum-sum-of-four-digit-number-after-splitting-digits,refill
+leetcode/longer-contiguous-segments-of-ones-than-zeros,refill
+leetcode/pass-the-pillow,refill
+leetcode/uncrossed-lines,refill
+leetcode/diagonal-traverse-ii,refill
+leetcode/minimum-sum-of-squared-difference,refill
+leetcode/number-of-people-aware-of-a-secret,refill
+leetcode/find-the-maximum-number-of-elements-in-subset,refill
+leetcode/longest-harmonious-subsequence,refill
+leetcode/sum-of-beauty-of-all-substrings,refill
+leetcode/maximum-length-of-repeated-subarray,refill
+leetcode/power-of-four,refill
+leetcode/count-operations-to-obtain-zero,refill
+leetcode/minimum-difference-between-largest-and-smallest-value-in-three-moves,refill
+leetcode/find-the-largest-area-of-square-inside-two-rectangles,refill
+leetcode/bomb-enemy,refill
+leetcode/minimum-time-to-visit-disappearing-nodes,refill
+leetcode/synonymous-sentences,refill
+leetcode/minimum-operations-to-make-a-special-number,refill
+leetcode/squirrel-simulation,refill
+leetcode/minimum-number-of-pushes-to-type-word-i,refill
+leetcode/maximum-difference-between-increasing-elements,refill
+leetcode/count-pairs-in-two-arrays,refill
+leetcode/number-of-common-factors,refill
+leetcode/number-of-ways-to-select-buildings,refill
+leetcode/destroying-asteroids,refill
+leetcode/subarray-sum-equals-k,refill
+leetcode/long-pressed-name,refill
+leetcode/minimum-addition-to-make-integer-beautiful,refill
+leetcode/spiral-matrix-ii,refill
+leetcode/single-threaded-cpu,refill
+leetcode/make-costs-of-paths-equal-in-a-binary-tree,refill
+leetcode/can-convert-string-in-k-moves,refill
+leetcode/construct-product-matrix,refill
+leetcode/find-the-highest-altitude,refill
+leetcode/sparse-matrix-multiplication,refill
+leetcode/binary-tree-zigzag-level-order-traversal,refill
+leetcode/minimum-speed-to-arrive-on-time,refill
+leetcode/partition-string-into-substrings-with-values-at-most-k,refill
+leetcode/day-of-the-year,refill
+leetcode/optimal-division,refill
+leetcode/moving-stones-until-consecutive,refill
+leetcode/kth-distinct-string-in-an-array,refill
+leetcode/minimum-number-of-operations-to-make-elements-in-array-distinct,refill
+leetcode/fizz-buzz,refill
+leetcode/shuffle-string,refill
+leetcode/number-of-dice-rolls-with-target-sum,refill
+leetcode/sum-of-root-to-leaf-binary-numbers,refill
+leetcode/binary-prefix-divisible-by-5,refill
+leetcode/cells-with-odd-values-in-a-matrix,refill
+leetcode/merge-two-binary-trees,refill
+leetcode/longest-repeating-character-replacement,refill
+leetcode/shortest-subarray-with-or-at-least-k-i,refill
+leetcode/alternating-groups-ii,refill
+leetcode/maximize-the-number-of-target-nodes-after-connecting-trees-i,refill
+leetcode/subtree-of-another-tree,refill
+leetcode/elimination-game,refill
+leetcode/largest-combination-with-bitwise-and-greater-than-zero,refill
+leetcode/height-of-special-binary-tree,refill
+leetcode/maximum-enemy-forts-that-can-be-captured,refill
+leetcode/check-if-two-chessboard-squares-have-the-same-color,refill
+leetcode/magnetic-force-between-two-balls,refill
+leetcode/longest-univalue-path,refill
+leetcode/shortest-subarray-with-or-at-least-k-ii,refill
+leetcode/maximize-greatness-of-an-array,refill
+leetcode/make-three-strings-equal,refill
+leetcode/put-boxes-into-the-warehouse-i,refill
+leetcode/maximum-linear-stock-score,refill
+leetcode/one-edit-distance,refill
+leetcode/lexicographically-smallest-palindrome,refill
+leetcode/count-substrings-with-k-frequency-characters-i,refill
+leetcode/maximum-points-after-enemy-battles,refill
+leetcode/maximize-number-of-subsequences-in-a-string,refill
+leetcode/cinema-seat-allocation,refill
+leetcode/substring-matching-pattern,refill
+leetcode/check-if-it-is-possible-to-split-array,refill
+leetcode/split-a-string-in-balanced-strings,refill
+leetcode/corporate-flight-bookings,refill
+leetcode/minimum-swaps-to-group-all-1s-together,refill
+leetcode/two-best-non-overlapping-events,refill
+leetcode/count-number-of-pairs-with-absolute-difference-k,refill
+leetcode/maximum-frequency-of-an-element-after-performing-operations-i,refill
+leetcode/maximum-number-of-matching-indices-after-right-shifts,refill
+leetcode/minimum-number-of-flips-to-make-the-binary-string-alternating,refill
+leetcode/minimum-number-of-swaps-to-make-the-binary-string-alternating,refill
+leetcode/number-of-burgers-with-no-waste-of-ingredients,refill
+leetcode/count-beautiful-substrings-i,refill
+leetcode/find-the-derangement-of-an-array,refill
+leetcode/shortest-and-lexicographically-smallest-beautiful-string,refill
+leetcode/closest-prime-numbers-in-range,refill
+leetcode/count-almost-equal-pairs-i,refill
+leetcode/minimum-number-of-steps-to-make-two-strings-anagram-ii,refill
+leetcode/construct-the-minimum-bitwise-array-i,refill
+leetcode/maximum-depth-of-binary-tree,refill
+leetcode/h-index,refill
+leetcode/number-of-equal-count-substrings,refill
+leetcode/minimum-deletions-to-make-array-beautiful,refill
+leetcode/minimum-number-of-seconds-to-make-mountain-height-zero,refill
+leetcode/counting-bits,refill
+leetcode/minimum-time-difference,refill
+leetcode/maximize-total-tastiness-of-purchased-fruits,refill

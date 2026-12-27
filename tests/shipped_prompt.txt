@@ -1,0 +1,10 @@
+Solve the following code problem step by step. The last part of your response should be the solution to the problem in form ```
+python
+CODE
+``` where CODE is the solution for the problem.
+
+QUESTION
+Remember to put your solution inside the ```
+python
+CODE
+``` tags

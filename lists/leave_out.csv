@@ -1,0 +1,186 @@
+id,why
+humaneval/32,the reference solution fails a visible example
+humaneval/47,the reference solution fails a visible example
+leetcode/3sum-closest,its text overlaps a public RL training question (74% of its 13-word pieces)
+leetcode/3sum-with-multiplicity,its text overlaps a public RL training question (27% of its 13-word pieces)
+leetcode/airplane-seat-assignment-probability,its text overlaps a public RL training question (31% of its 13-word pieces)
+leetcode/best-time-to-buy-and-sell-stock-iii,its text overlaps a public RL training question (31% of its 13-word pieces)
+leetcode/best-time-to-buy-and-sell-stock-iv,its text overlaps a public RL training question (26% of its 13-word pieces)
+leetcode/capacity-to-ship-packages-within-d-days,its text overlaps a public RL training question (76% of its 13-word pieces)
+leetcode/cat-and-mouse,its text overlaps a public RL training question (67% of its 13-word pieces)
+leetcode/cat-and-mouse-ii,the reference solution is too slow in our test box
+leetcode/check-if-a-string-contains-all-binary-codes-of-size-k,its text overlaps a public RL training question (29% of its 13-word pieces)
+leetcode/check-if-an-original-string-exists-given-two-encoded-strings,the reference solution is too slow in our test box
+leetcode/closest-subsequence-sum,the reference solution is too slow in our test box
+leetcode/coin-change,its text overlaps a public RL training question (58% of its 13-word pieces)
+leetcode/confusing-number-ii,the reference solution is too slow in our test box
+leetcode/constrained-subsequence-sum,its text overlaps a public RL training question (100% of its 13-word pieces)
+leetcode/contains-duplicate-ii,its text overlaps a public RL training question (36% of its 13-word pieces)
+leetcode/count-binary-substrings,its text overlaps a public RL training question (40% of its 13-word pieces)
+leetcode/count-largest-group,its text overlaps a public RL training question (42% of its 13-word pieces)
+leetcode/count-servers-that-communicate,its text overlaps a public RL training question (79% of its 13-word pieces)
+leetcode/count-vowels-permutation,its text overlaps a public RL training question (100% of its 13-word pieces)
+leetcode/day-of-the-week,its text overlaps a public RL training question (100% of its 13-word pieces)
+leetcode/decode-string,its text overlaps a public RL training question (55% of its 13-word pieces)
+leetcode/decoded-string-at-index,its text overlaps a public RL training question (46% of its 13-word pieces)
+leetcode/dungeon-game,its text overlaps a public RL training question (39% of its 13-word pieces)
+leetcode/element-appearing-more-than-25-in-sorted-array,its text overlaps a public RL training question (100% of its 13-word pieces)
+leetcode/excel-sheet-column-number,its text overlaps a public RL training question (50% of its 13-word pieces)
+leetcode/find-latest-group-of-size-m,its text overlaps a public RL training question (72% of its 13-word pieces)
+leetcode/find-numbers-with-even-number-of-digits,its text overlaps a public RL training question (100% of its 13-word pieces)
+leetcode/find-the-number-of-subsequences-with-equal-gcd,the reference solution is too slow in our test box
+leetcode/flip-game-ii,the reference solution is too slow in our test box
+leetcode/get-equal-substrings-within-budget,its text overlaps a public RL training question (28% of its 13-word pieces)
+leetcode/goat-latin,its text overlaps a public RL training question (92% of its 13-word pieces)
+leetcode/hamming-distance,its text overlaps a public RL training question (67% of its 13-word pieces)
+leetcode/happy-number,its text overlaps a public RL training question (23% of its 13-word pieces)
+leetcode/jump-game-iv,its text overlaps a public RL training question (100% of its 13-word pieces)
+leetcode/kth-smallest-element-in-a-sorted-matrix,its text overlaps a public RL training question (27% of its 13-word pieces)
+leetcode/last-stone-weight-ii,the reference solution is too slow in our test box
+leetcode/least-number-of-unique-integers-after-k-removals,its text overlaps a public RL training question (62% of its 13-word pieces)
+leetcode/letter-tile-possibilities,its text overlaps a public RL training question (100% of its 13-word pieces)
+leetcode/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit,its text overlaps a public RL training question (100% of its 13-word pieces)
+leetcode/longest-palindromic-subsequence,its text overlaps a public RL training question (52% of its 13-word pieces)
+leetcode/longest-well-performing-interval,its text overlaps a public RL training question (100% of its 13-word pieces)
+leetcode/make-array-strictly-increasing,its text overlaps a public RL training question (100% of its 13-word pieces)
+leetcode/max-number-of-k-sum-pairs,its text overlaps a public RL training question (62% of its 13-word pieces)
+leetcode/maximize-distance-to-closest-person,its text overlaps a public RL training question (100% of its 13-word pieces)
+leetcode/maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts,its text overlaps a public RL training question (64% of its 13-word pieces)
+leetcode/maximum-candies-you-can-get-from-boxes,its text overlaps a public RL training question (25% of its 13-word pieces)
+leetcode/maximum-difference-between-node-and-ancestor,its text overlaps a public RL training question (78% of its 13-word pieces)
+leetcode/maximum-hamming-distances,the reference solution is too slow in our test box
+leetcode/maximum-length-of-a-concatenated-string-with-unique-characters,the reference solution is too slow in our test box
+leetcode/maximum-number-of-achievable-transfer-requests,the reference solution is too slow in our test box
+leetcode/maximum-number-of-occurrences-of-a-substring,its text overlaps a public RL training question (68% of its 13-word pieces)
+leetcode/maximum-number-of-vowels-in-a-substring-of-given-length,its text overlaps a public RL training question (91% of its 13-word pieces)
+leetcode/maximum-path-quality-of-a-graph,the reference solution is too slow in our test box
+leetcode/maximum-product-of-the-length-of-two-palindromic-subsequences,the reference solution is too slow in our test box
+leetcode/maximum-score-words-formed-by-letters,its text overlaps a public RL training question (100% of its 13-word pieces)
+leetcode/min-cost-climbing-stairs,its text overlaps a public RL training question (49% of its 13-word pieces)
+leetcode/minimum-cost-to-move-chips-to-the-same-position,its text overlaps a public RL training question (100% of its 13-word pieces)
+leetcode/minimum-flips-to-make-a-or-b-equal-to-c,its text overlaps a public RL training question (63% of its 13-word pieces)
+leetcode/minimum-knight-moves,the reference solution is too slow in our test box
+leetcode/minimum-number-of-days-to-eat-n-oranges,its text overlaps a public RL training question (81% of its 13-word pieces)
+leetcode/minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix,its text overlaps a public RL training question (40% of its 13-word pieces)
+leetcode/minimum-number-of-k-consecutive-bit-flips,its text overlaps a public RL training question (48% of its 13-word pieces)
+leetcode/minimum-number-of-work-sessions-to-finish-the-tasks,the reference solution is too slow in our test box
+leetcode/minimum-value-to-get-positive-step-by-step-sum,its text overlaps a public RL training question (100% of its 13-word pieces)
+leetcode/new-21-game,its text overlaps a public RL training question (54% of its 13-word pieces)
+leetcode/next-greater-numerically-balanced-number,the reference solution is too slow in our test box
+leetcode/number-of-equivalent-domino-pairs,its text overlaps a public RL training question (100% of its 13-word pieces)
+leetcode/number-of-good-pairs,its text overlaps a public RL training question (20% of its 13-word pieces)
+leetcode/number-of-steps-to-reduce-a-number-in-binary-representation-to-one,its text overlaps a public RL training question (56% of its 13-word pieces)
+leetcode/number-of-students-doing-homework-at-a-given-time,its text overlaps a public RL training question (100% of its 13-word pieces)
+leetcode/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold,its text overlaps a public RL training question (100% of its 13-word pieces)
+leetcode/number-of-substrings-containing-all-three-characters,its text overlaps a public RL training question (39% of its 13-word pieces)
+leetcode/number-of-valid-words-for-each-puzzle,the reference solution is too slow in our test box
+leetcode/number-of-ways-to-wear-different-hats-to-each-other,the reference solution is too slow in our test box
+leetcode/paint-house-iii,its text overlaps a public RL training question (68% of its 13-word pieces)
+leetcode/partition-equal-subset-sum,the reference solution is too slow in our test box
+leetcode/patching-array,its text overlaps a public RL training question (52% of its 13-word pieces)
+leetcode/path-with-maximum-gold,the reference solution is too slow in our test box
+leetcode/plus-one-linked-list,its text overlaps a public RL training question (45% of its 13-word pieces)
+leetcode/push-dominoes,its text overlaps a public RL training question (28% of its 13-word pieces)
+leetcode/remove-all-adjacent-duplicates-in-string,its text overlaps a public RL training question (22% of its 13-word pieces)
+leetcode/remove-all-adjacent-duplicates-in-string-ii,its text overlaps a public RL training question (84% of its 13-word pieces)
+leetcode/reorder-data-in-log-files,its text overlaps a public RL training question (22% of its 13-word pieces)
+leetcode/replace-all-s-to-avoid-consecutive-repeating-characters,its text overlaps a public RL training question (77% of its 13-word pieces)
+leetcode/reverse-bits,its text overlaps a public RL training question (38% of its 13-word pieces)
+leetcode/shortest-path-to-get-all-keys,its text overlaps a public RL training question (47% of its 13-word pieces)
+leetcode/smallest-integer-divisible-by-k,the reference solution is too slow in our test box
+leetcode/special-permutations,the reference solution is too slow in our test box
+leetcode/split-a-string-into-the-max-number-of-unique-substrings,the reference solution is too slow in our test box
+leetcode/stickers-to-spell-word,the reference solution fails a hidden test
+leetcode/stone-game-iii,its text overlaps a public RL training question (85% of its 13-word pieces)
+leetcode/sudoku-solver,the reference solution is too slow in our test box
+leetcode/sum-of-mutated-array-closest-to-target,its text overlaps a public RL training question (41% of its 13-word pieces)
+leetcode/sum-of-square-numbers,the reference solution is too slow in our test box
+leetcode/the-k-th-lexicographical-string-of-all-happy-strings-of-length-n,its text overlaps a public RL training question (100% of its 13-word pieces)
+leetcode/time-needed-to-inform-all-employees,its text overlaps a public RL training question (72% of its 13-word pieces)
+leetcode/total-hamming-distance,its text overlaps a public RL training question (27% of its 13-word pieces)
+leetcode/transpose-matrix,its text overlaps a public RL training question (45% of its 13-word pieces)
+leetcode/two-sum,its text overlaps a public RL training question (44% of its 13-word pieces)
+leetcode/unique-paths-iii,the reference solution is too slow in our test box
+leetcode/word-search-ii,the reference solution is too slow in our test box
+mbpp/255,the reference solution is too slow in our test box
+mbpp/82,our reference passes all tests of an RL training question with similar text
+mbpp/93,our reference passes all tests of an RL training question with the same function name
+mbpp/99,our reference passes all tests of an RL training question with the same function name
+mbpp/161,our reference passes all tests of an RL training question with the same function name
+mbpp/162,our reference passes all tests of an RL training question with the same function name
+mbpp/171,our reference passes all tests of an RL training question with similar text
+mbpp/224,our reference passes all tests of an RL training question with the same function name
+mbpp/247,our reference passes all tests of an RL training question with similar text
+mbpp/269,our reference passes all tests of an RL training question with similar text
+mbpp/297,our reference passes all tests of an RL training question with the same function name
+mbpp/406,our reference passes all tests of an RL training question with similar text
+mbpp/428,our reference passes all tests of an RL training question with the same function name
+mbpp/458,our reference passes all tests of an RL training question with similar text
+mbpp/598,our reference passes all tests of an RL training question with similar text
+mbpp/600,our reference passes all tests of an RL training question with the same function name
+mbpp/604,our reference passes all tests of an RL training question with the same function name
+mbpp/605,our reference passes all tests of an RL training question with similar text
+mbpp/606,our reference passes all tests of an RL training question with similar text
+mbpp/629,our reference passes all tests of an RL training question with similar text
+mbpp/635,our reference passes all tests of an RL training question with the same function name
+mbpp/733,our reference passes all tests of an RL training question with the same function name
+mbpp/751,our reference passes all tests of an RL training question with similar text
+mbpp/757,our reference passes all tests of an RL training question with the same function name
+mbpp/803,our reference passes all tests of an RL training question with the same function name
+humaneval/5,our reference passes all tests of an RL training question with the same function name
+humaneval/6,our reference passes all tests of an RL training question with the same function name
+humaneval/10,our reference passes all tests of an RL training question with the same function name
+humaneval/13,our reference passes all tests of an RL training question with similar text
+humaneval/12,our reference passes all tests of an RL training question with the same function name
+humaneval/18,our reference passes all tests of an RL training question with the same function name
+humaneval/26,our reference passes all tests of an RL training question with the same function name
+humaneval/31,our reference passes all tests of an RL training question with the same function name
+humaneval/39,our reference passes all tests of an RL training question with similar text
+humaneval/45,our reference passes all tests of an RL training question with the same function name
+humaneval/48,our reference passes all tests of an RL training question with the same function name
+humaneval/51,our reference passes all tests of an RL training question with the same function name
+humaneval/53,our reference passes all tests of an RL training question with the same function name
+humaneval/56,our reference passes all tests of an RL training question with the same function name
+humaneval/55,our reference passes all tests of an RL training question with the same function name
+humaneval/60,our reference passes all tests of an RL training question with the same function name
+humaneval/61,our reference passes all tests of an RL training question with the same function name
+humaneval/63,our reference passes all tests of an RL training question with the same function name
+humaneval/70,our reference passes all tests of an RL training question with the same function name
+humaneval/71,our reference passes all tests of an RL training question with the same function name
+humaneval/72,our reference passes all tests of an RL training question with the same function name
+humaneval/98,our reference passes all tests of an RL training question with the same function name
+humaneval/114,our reference passes all tests of an RL training question with the same function name
+humaneval/118,our reference passes all tests of an RL training question with the same function name
+humaneval/137,our reference passes all tests of an RL training question with the same function name
+leetcode/simplify-path,our reference passes all tests of an RL training question with the same function name
+leetcode/daily-temperatures,our reference passes all tests of an RL training question with the same function name
+leetcode/perfect-number,our reference passes all tests of an RL training question with similar text
+leetcode/divisor-game,our reference passes all tests of an RL training question with the same function name
+leetcode/number-of-1-bits,our reference passes all tests of an RL training question with the same function name
+leetcode/parallel-courses,our reference passes all tests of an RL training question with similar text
+leetcode/remove-interval,our reference passes all tests of an RL training question with the same function name
+leetcode/find-center-of-star-graph,our reference passes all tests of an RL training question with the same function name
+leetcode/form-array-by-concatenating-subarrays-of-another-array,our reference passes all tests of an RL training question with the same function name
+leetcode/valid-anagram,our reference passes all tests of an RL training question with the same function name
+leetcode/minimum-size-subarray-sum,our reference passes all tests of an RL training question with the same function name
+leetcode/best-time-to-buy-and-sell-stock-ii,our reference passes all tests of an RL training question with the same function name
+leetcode/maximum-subarray,our reference passes all tests of an RL training question with similar text
+leetcode/can-make-palindrome-from-substring,our reference passes all tests of an RL training question with the same function name
+leetcode/number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers,our reference passes all tests of an RL training question with the same function name
+leetcode/minimum-score-triangulation-of-polygon,our reference passes all tests of an RL training question with the same function name
+leetcode/armstrong-number,our reference passes all tests of an RL training question with the same function name
+leetcode/string-to-integer-atoi,our reference passes all tests of an RL training question with the same function name
+leetcode/swap-for-longest-repeated-character-substring,its text is very close to an RL training question
+leetcode/longest-increasing-subsequence,its text is very close to an RL training question
+leetcode/shortest-unsorted-continuous-subarray,its text is very close to an RL training question
+leetcode/check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence,its text is very close to an RL training question
+mbpp/782,its text is very close to an RL training question
+leetcode/course-schedule,its text is very close to an RL training question
+leetcode/before-and-after-puzzle,our reference passes all tests of an RL training question with the same function name
+leetcode/merge-intervals,our reference passes all tests of an RL training question with similar text
+leetcode/vowel-spellchecker,our reference passes all tests of an RL training question with similar text
+leetcode/house-robber-ii,our reference passes all tests of an RL training question with the same function name
+leetcode/maximum-product-subarray,our reference passes all tests of an RL training question with the same function name
+leetcode/shortest-path-to-get-food,our reference passes all tests of an RL training question with the same function name
+leetcode/lowest-common-ancestor-of-a-binary-tree,its tests accept a program that does nothing
+leetcode/lowest-common-ancestor-of-a-binary-tree-ii,its tests accept a program that does nothing

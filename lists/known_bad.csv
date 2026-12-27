@@ -1,0 +1,30 @@
+id,why
+humaneval/132,'subsequence' read as substring
+humaneval/95,a number key became text
+mbpp/102,reference writes '_' for empty parts; name style disputed
+mbpp/119,inputs where no or many numbers are single
+mbpp/160,reference ignores solutions with a negative x
+mbpp/223,n differs from the list length; and hidden answers are all False
+mbpp/294,reference mixes up True and numbers
+mbpp/410,reference ignores decimals
+mbpp/446,"reference counts repeats, original MBPP does not"
+mbpp/447,decimals in a mixed list compared exactly
+mbpp/451,"reference removes only spaces, text says all whitespace"
+mbpp/459,old wrong reference: deletes everything that is not a lowercase letter
+mbpp/465,'empty' not defined
+mbpp/556,second argument not explained
+mbpp/559,old wrong reference: answers 0 when all numbers are negative
+mbpp/576,"reference accepts gaps, original MBPP does not"
+mbpp/577,inputs outside factorial's domain
+mbpp/589,a > b: rule not stated
+mbpp/593,reference deletes zero parts of an IP (10.0.0.1 -> 10...1); many inputs are not IPs
+mbpp/639,reference also demands lowercase after the first letter
+mbpp/737,hidden tests never assert: every program that loads and passes the shown tests is called right
+mbpp/759,'precision of 2' has several readings
+mbpp/771,empty text: rule not stated
+mbpp/786,unsorted inputs
+mbpp/787,hidden tests never assert: every program that loads and passes the shown tests is called right
+mbpp/790,reference also demands odd numbers at odd places
+mbpp/794,hidden tests never assert: every program that loads and passes the shown tests is called right
+mbpp/800,"reference removes only spaces, text says all whitespace"
+mbpp/806,"reference returns the last run, not the longest"
