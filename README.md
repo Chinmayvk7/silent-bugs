@@ -19,11 +19,13 @@ reinforcement learning on code tests. Both get exactly the same prompt. See `mod
 | 5 | `uv run run_tests.py trial && uv run gate1.py trial` | runs the programs, prints the Gate 1 numbers and a price forecast |
 | 6 | `uv run read_answers.py trial` | makes a page with 5 answers from every pile, to read yourself |
 
+The first trial failed Gate 1 (`LOG.md`, day 5). Its repeat has 40 fresh tasks: the same steps 4 to 6 with `--run trial2` and `trial2`.
+
 ## Files
 
 | File | Job |
 |---|---|
-| `make_tasks.py`, `limits.py`, `lists/` | which tasks we use, with a reason for every task that we leave out |
+| `make_tasks.py`, `limits.py`, `special_rules.py`, `lists/` | which tasks we use, with a reason for every task that we leave out |
 | `prompts.py` | the exact text each model sees |
 | `sample.py`, `worker.py` | ask a model for answers. `worker.py` works on any GPU machine, `sample.py` starts it on Modal |
 | `run_tests.py`, `box.py`, `Dockerfile.box` | run the programs in a container with no network and no access to your files |
@@ -36,4 +38,4 @@ reinforcement learning on code tests. Both get exactly the same prompt. See `mod
 - Model programs run only in the locked box, never directly on the laptop.
 - Keys live in `.env`, which git ignores. Never in code, chat or screenshots.
 - For runs longer than half an hour, use `uv run modal run --detach sample.py ...`, so that a sleeping laptop does not stop them.
-  To fetch the answers afterwards, run the same command again: finished questions are skipped.
+  To fetch the answers afterwards: `uv run modal run sample.py --run NAME --only fetch`.

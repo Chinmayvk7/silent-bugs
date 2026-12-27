@@ -1,0 +1,34 @@
+id,times,broken,repaired
+leetcode/categorize-box-according-to-criteria,3,equal to 104,equal to 10^4
+leetcode/categorize-box-according-to-criteria,1,equal to 109,equal to 10^9
+leetcode/categorize-box-according-to-criteria,2,<= 109,<= 10^9
+leetcode/categorize-box-according-to-criteria,1,8 * 106,8 * 10^6
+leetcode/check-completeness-of-a-binary-tree,1,1 and 2h nodes,1 and 2^h nodes
+leetcode/check-if-number-is-a-sum-of-powers-of-three,1,y == 3x,y == 3^x
+leetcode/check-if-number-is-a-sum-of-powers-of-three,1,12 = 31 + 32,12 = 3^1 + 3^2
+leetcode/check-if-number-is-a-sum-of-powers-of-three,1,91 = 30 + 32 + 34,91 = 3^0 + 3^2 + 3^4
+leetcode/complex-number-multiplication,1,i2 == -1,i^2 == -1
+leetcode/complex-number-multiplication,2,1 + i2,1 + i^2
+leetcode/count-the-number-of-k-free-subsets,1,24 = 16,2^4 = 16
+leetcode/find-kth-bit-in-nth-binary-string,1,<= 2n - 1,<= 2^n - 1
+leetcode/find-the-maximum-number-of-elements-in-subset,1,"[x, x2, x4, ..., xk/2, xk, xk/2, ..., x4, x2, x]","[x, x^2, x^4, ..., x^(k/2), x^k, x^(k/2), ..., x^4, x^2, x]"
+leetcode/maximum-xor-product,4,0 <= x < 2n,0 <= x < 2^n
+leetcode/maximum-xor-product,1,"0 <= a, b < 250","0 <= a, b < 2^50"
+leetcode/minimum-operations-to-reduce-an-integer-to-0,1,x == 2i,x == 2^i
+leetcode/minimum-operations-to-reduce-an-integer-to-0,1,Add 20 = 1,Add 2^0 = 1
+leetcode/minimum-operations-to-reduce-an-integer-to-0,1,Subtract 23 = 8,Subtract 2^3 = 8
+leetcode/minimum-operations-to-reduce-an-integer-to-0,1,Subtract 25 = 32,Subtract 2^5 = 32
+leetcode/minimum-operations-to-reduce-an-integer-to-0,1,Add 21 = 2,Add 2^1 = 2
+leetcode/minimum-operations-to-reduce-an-integer-to-0,1,Add 23 = 8,Add 2^3 = 8
+leetcode/minimum-operations-to-reduce-an-integer-to-0,1,Subtract 26 = 64,Subtract 2^6 = 64
+leetcode/minimum-speed-to-arrive-on-time,1,exceed 107,exceed 10^7
+leetcode/minimum-sum-of-squared-difference,9,)2,)^2
+leetcode/minimum-time-to-repair-cars,1,r * n2,r * n^2
+leetcode/number-of-dice-rolls-with-target-sum,1,out of the kn total,out of the k^n total
+leetcode/power-of-four,1,n == 4x,n == 4^x
+leetcode/snakes-and-ladders,7,n2,n^2
+leetcode/sort-transformed-array,1,ax2 + bx,ax^2 + bx
+leetcode/spiral-matrix-ii,1,1 to n2,1 to n^2
+leetcode/walking-robot-simulation,1,32 + 42 = 25,3^2 + 4^2 = 25
+leetcode/walking-robot-simulation,1,12 + 82 = 65,1^2 + 8^2 = 65
+leetcode/walking-robot-simulation,1,62 = 36,6^2 = 36

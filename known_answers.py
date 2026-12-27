@@ -11,7 +11,7 @@ import sys
 
 from run_tests import DATA, in_portions, job_for, load, verdict
 
-FILES = ("short", "leetcode", "trial")
+FILES = ("short", "leetcode", "trial", "trial2")
 tasks = {t["id"]: t for name in FILES for t in load(DATA / f"tasks_{name}.jsonl")}
 
 

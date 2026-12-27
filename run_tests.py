@@ -9,6 +9,7 @@ import os
 import re
 import subprocess
 import sys
+import textwrap
 from pathlib import Path
 
 DATA = Path("data")
@@ -20,27 +21,33 @@ LOCKED = ["docker", "run", "--rm", "-i",
           "--cap-drop", "ALL", "--security-opt", "no-new-privileges"]
 
 
-def code_blocks(answer):
-    """All finished code blocks, in order."""
-    # The prompt shows a block with the word "python" on its own line, so drop that word wherever it stands
-    return [re.sub(r"\A\s*(python3?|py)?[ \t]*\n", "", b, flags=re.I).rstrip()
-            for b in re.findall(r"```(.*?)```", answer, flags=re.S)]
+# What stands between two programs? ``` with or without the word python, or </think>, the end of the thinking.
+# Our prompt also shows the words python and CODE on lines of their own, so a line with only such a word is a mark too.
+MARK = re.compile(r"```(?:[ \t]*(?:[Pp]ython3?|py)\b)?|</think>|^[ \t]*(?:[Pp]ython3?|CODE)[ \t]*$", flags=re.M)
+
+
+def pieces(answer):
+    """The text between every two neighbouring marks, in order."""
+    cut = [piece.strip("\n") for piece in MARK.split(answer)]
+    return [textwrap.dedent(p).strip("\n") if p[:1] in (" ", "\t") else p for p in cut]  # a block inside a list is moved to the right
+
+
+def parts(program):
+    """The statements of a program. Empty if it is not valid Python."""
+    try:
+        return ast.parse(program).body
+    except (SyntaxError, ValueError, MemoryError, RecursionError):
+        return []
 
 
 def pick_program(answer, entry=""):
-    """The last finished block that defines the asked function. If no block does: the last one.
-    If there is no block at all: the whole answer, if it is Python. The same rule for both models."""
-    blocks, name = code_blocks(answer), entry.split("(")[0]
-    asked = [b for b in blocks if name and parses(b) and re.search(rf"^(def|class)\s+{name}\b", b, flags=re.M)]
-    return (asked or blocks or [answer if parses(answer) else ""])[-1]
-
-
-def parses(program):
-    try:
-        ast.parse(program)
-        return bool(program.strip())
-    except (SyntaxError, ValueError):
-        return False
+    """The last piece that is valid Python and defines the asked name. If no piece does: the last piece that defines anything.
+    The same rule for both models."""
+    name, _, method = entry.replace("()", "").partition(".")  # "add", or "Solution" and "addTwo": every LeetCode program is called Solution
+    programs = [p for p in pieces(answer) if any(not isinstance(part, ast.Expr) for part in parts(p))]
+    asked = [p for p in programs if any(getattr(part, "name", "") == name for part in parts(p))]
+    exact = [p for p in asked if re.search(rf"^\s+def {method}\b", p, flags=re.M)] if method else []
+    return (exact or asked or programs or [""])[-1]
 
 
 CORES = min(4, os.cpu_count() or 1)
@@ -102,9 +109,9 @@ if __name__ == "__main__":
     jobs = []
     for i, a in enumerate(answers):
         a.update(program=pick_program(a["text"], tasks[a["id"]]["entry"]), tested="no program")
-        if parses(a["program"]):
+        if a["program"]:
             jobs.append(job_for(i, tasks[a["id"]], a["program"]))
-    print(f"{len(answers)} answers, {len(jobs)} of them contain a program that parses. Testing them now ...")
+    print(f"{len(answers)} answers, {len(jobs)} of them contain a program. Testing them now ...")
     for r in in_portions(jobs, workers=max(2, (os.cpu_count() or 4) - 2)):
         a = answers[r["key"]]
         a.update(marks=r["marks"], error=r["error"], errors=r["why"][:3], tested=verdict(r, tasks[a["id"]]))

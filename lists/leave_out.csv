@@ -184,3 +184,11 @@ leetcode/maximum-product-subarray,our reference passes all tests of an RL traini
 leetcode/shortest-path-to-get-food,our reference passes all tests of an RL training question with the same function name
 leetcode/lowest-common-ancestor-of-a-binary-tree,its tests accept a program that does nothing
 leetcode/lowest-common-ancestor-of-a-binary-tree-ii,its tests accept a program that does nothing
+leetcode/binary-tree-upside-down,only 7 hidden tests are left that keep the rules of the question (we need 10)
+leetcode/distribute-coins-in-binary-tree,only 8 hidden tests are left that keep the rules of the question (we need 10)
+leetcode/node-with-highest-edge-score,only 9 hidden tests are left that keep the rules of the question (we need 10)
+leetcode/maximum-binary-tree-ii,only 4 hidden tests are left that keep the rules of the question (we need 10)
+leetcode/closest-leaf-in-a-binary-tree,"several right answers: the question says ""Either 2 or 3 is the nearest leaf"", the public test wants 3 only"
+leetcode/combination-sum-ii,several right answers: the question does not give the order of the combinations
+leetcode/path-sum-ii,several right answers: the question does not give the order of the paths
+leetcode/convert-the-temperature,"decimal answers: the question allows a small difference, the public tests compare to the last digit"

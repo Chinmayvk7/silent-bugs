@@ -68,7 +68,7 @@ def run(repo, revision, style, tasks, out_path, n, max_tokens, temperature=1.0, 
             if not result.finished:
                 continue
             rows = [dict(id=asked[result.request_id]["id"], sample=a.index, text=a.text, finished=a.finish_reason == "stop",
-                         why=a.finish_reason, tokens=len(a.token_ids), prompt_tokens=len(result.prompt_token_ids), **settings)
+                         why=a.finish_reason, stopped_by=a.stop_reason, tokens=len(a.token_ids), prompt_tokens=len(result.prompt_token_ids), **settings)
                     for a in result.outputs]
             with open(out_path, "a", encoding="utf-8") as f:  # save every question as soon as it is ready
                 f.write("".join(json.dumps(r) + "\n" for r in rows))

@@ -2,6 +2,38 @@
 
 One entry a day, newest on top. Three lines are enough.
 
+## Day 5
+- Did:
+- Broke, and how I fixed it: **Gate 1 failed.** 72% of the base answers and 91% of the RL answers were usable, we need 80% of both.
+  All 29 lost answers were read. Of the 22 lost base answers, 6 were our fault: one stray ``` shifted all marks after it, a mark was
+  missing, or the word CODE from our own prompt stood inside the program. The other 16 are the base model's own: no program at all,
+  broken code, a wrong name, another question. All 7 lost RL answers are the model's own too.
+- Next:
+- Decided, and why: all of it after the first trial, but before any question of the study was asked. The same for both models.
+  - **Reading rule:** we look at the text between every two neighbouring marks, not at pairs of marks. We take the last piece that is
+    valid Python and defines the asked function or method. Four AI readers, who did not know the model, the verdict or our choice, read
+    80 answers: the new rule agrees with them in 79, the old one in 75. On 9,001 public answers of the base model and of an older RL run
+    it finds 63 programs more and loses none. It helps almost only the base model, because the RL model keeps the form anyway.
+  - **The first trial still counts as failed.** With the new rule the base model reaches exactly 80% (79% if the tasks were mixed like in
+    round 1), but the rule was built with these answers. So we repeat the trial with 40 fresh tasks (`lists/trial2.csv`). The prompt and
+    the 80% mark stay. The RL model practised near-copies of 18 of the 40, so we read only the usable share there, not "right".
+  - **Rule for a near miss,** written before the second trial has an answer: a model that is really at 80% passes an 80% test only about
+    half the time. So if the base model lands between 70% and 80%, less than 20 points behind the RL model, we go on only if our script
+    reads at least 38 of 40 answers rightly. Then the loss stands next to every result, and we repeat the main number on tasks where both
+    models have usable answers. This makes passing easier. I see no direction in which it pushes the gap.
+  - **Length limit:** 16,384 tokens, not 12,288. The rule is the old one, but the trial had few LeetCode tasks. Mixed like round 1, a
+    limit of 12,288 keeps only 92% of the finished RL answers.
+  - **Forbidden tests:** one of the two "silent bugs" of the trial was a right program. The test broke a rule that the question gives in
+    words. `limits.py` now reads such rules, and `special_rules.py` holds 38 more, written by hand. Of our 45,893 hidden LeetCode tests
+    another 1,651 are gone (3.6%), from 153 of the 500 tasks. This probably makes a gap smaller: the RL model has more right programs, so
+    a broken test had more chances to turn one of them into a fake bug.
+  - **Eight LeetCode tasks are out, 492 stay.** Four have fewer than 10 allowed hidden tests left. Three have several right answers, one
+    has decimal answers. The first check had missed them.
+  - **Tests in the wrong group:** 41 hidden tests counted as visible, because the search for examples ignored brackets and spaces. A
+    program that fails only there is a silent bug, not a visible failure.
+  - **Broken questions:** 18 LeetCode texts had lost a power, for example "a box is bulky from 104" instead of 10^4. Repaired, see
+    `lists/text_repairs.csv`.
+
 ## Day 4
 - Did:
 - Broke, and how I fixed it:

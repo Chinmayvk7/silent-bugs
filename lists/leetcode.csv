@@ -1,15 +1,12 @@
 id,from
 leetcode/roman-to-integer,first draw
-leetcode/combination-sum-ii,first draw
 leetcode/spiral-matrix,first draw
 leetcode/insert-interval,first draw
 leetcode/minimum-path-sum,first draw
 leetcode/validate-binary-search-tree,first draw
 leetcode/same-tree,first draw
-leetcode/path-sum-ii,first draw
 leetcode/pascals-triangle,first draw
 leetcode/single-number,first draw
-leetcode/binary-tree-upside-down,first draw
 leetcode/binary-tree-right-side-view,first draw
 leetcode/invert-binary-tree,first draw
 leetcode/count-univalue-subtrees,first draw
@@ -61,9 +58,7 @@ leetcode/validate-stack-sequences,first draw
 leetcode/most-stones-removed-with-same-row-or-column,first draw
 leetcode/array-of-doubled-pairs,first draw
 leetcode/subarray-sums-divisible-by-k,first draw
-leetcode/distribute-coins-in-binary-tree,first draw
 leetcode/find-the-town-judge,first draw
-leetcode/maximum-binary-tree-ii,first draw
 leetcode/clumsy-factorial,first draw
 leetcode/partition-array-into-three-parts-with-equal-sum,first draw
 leetcode/best-sightseeing-pair,first draw
@@ -189,7 +184,6 @@ leetcode/max-sum-of-a-pair-with-equal-sum-of-digits,first draw
 leetcode/best-poker-hand,first draw
 leetcode/number-of-zero-filled-subarrays,first draw
 leetcode/equal-row-and-column-pairs,first draw
-leetcode/node-with-highest-edge-score,first draw
 leetcode/minimum-recolors-to-get-k-consecutive-black-blocks,first draw
 leetcode/time-needed-to-rearrange-a-binary-string,first draw
 leetcode/largest-palindromic-number,first draw
@@ -353,7 +347,6 @@ leetcode/paint-house,refill
 leetcode/maximum-erasure-value,refill
 leetcode/ant-on-the-boundary,refill
 leetcode/minimum-seconds-to-equalize-a-circular-array,refill
-leetcode/convert-the-temperature,refill
 leetcode/partitioning-into-minimum-number-of-deci-binary-numbers,refill
 leetcode/bitwise-xor-of-all-pairings,refill
 leetcode/partition-array-for-maximum-sum,refill
@@ -366,7 +359,6 @@ leetcode/student-attendance-record-i,refill
 leetcode/categorize-box-according-to-criteria,refill
 leetcode/minimum-number-of-arrows-to-burst-balloons,refill
 leetcode/minimum-array-length-after-pair-removals,refill
-leetcode/closest-leaf-in-a-binary-tree,refill
 leetcode/find-the-first-player-to-win-k-games-in-a-row,refill
 leetcode/univalued-binary-tree,refill
 leetcode/find-polygon-with-the-largest-perimeter,refill

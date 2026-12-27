@@ -1,8 +1,8 @@
 """Step 1. Download three public task sets, clean them, and turn every task into the same simple record.
 
 A test is VISIBLE if its example stands in the question. All other tests are HIDDEN.
-Which tasks we use was decided before any model answered. The names and the reasons are in the folder lists/.
-Run:  uv run make_tasks.py          Writes five files data/tasks_*.jsonl
+Which tasks we use was decided before any model answered a question of the study. The names and the reasons are in the folder lists/.
+Run:  uv run make_tasks.py          Writes six files data/tasks_*.jsonl
 """
 import ast
 import csv
@@ -16,6 +16,7 @@ import pandas as pd
 from huggingface_hub import hf_hub_download
 
 import limits
+import special_rules
 
 DATA = Path("data")
 warnings.filterwarnings("ignore", category=SyntaxWarning)
@@ -50,8 +51,8 @@ def assertion(out, exp, atol):
 
 
 def squeeze(text):
-    """Ignore spaces and the kind of quotes when we look for an example in the question."""
-    return re.sub(r"\s+", "", str(text)).replace('"', "'")
+    """Ignore the kind of quotes, and spaces outside of quotes, when we look for an example in the question."""
+    return re.sub(r"(\"[^\"\n]*\"|'[^'\n]*')|\s+", lambda m: m[1] or "", str(text)).replace('"', "'")
 
 
 def split_evalplus(test_code):
@@ -127,10 +128,21 @@ def pieces(text):
     text = re.sub(r"[A-Za-z_]\w*\s*=\s*(?!=)", "", str(text))
     for a, b in (("null", "None"), ("true", "True"), ("false", "False")):
         text = re.sub(rf"\b{a}\b", b, text)
-    return re.findall(r"-?\d+(?:\.\d+)?|[A-Za-z_]+|[^\s\w\[\]\(\),\"'\\]", text)
+    return re.findall(r"-?\d+(?:\.\d+)?|[A-Za-z_]+|[^\s\w,\"'\\]", text)  # brackets count: [[1, 2], [3]] is not [[1], [2, 3]]
+
+
+def repaired(name, question, text_repairs):
+    """Put lost powers back. Under "Constraints" a rule finds them, in the text itself a list does that was checked by hand."""
+    question = limits.repair(question)  # "1 <= n <= 105" becomes "1 <= n <= 10^5" again
+    for row in text_repairs:
+        if row["id"] == name:  # "a box is bulky from 104" becomes "from 10^4" again
+            assert question.count(row["broken"]) == int(row["times"]), f"the public question has changed: {name}"
+            question = question.replace(row["broken"], row["repaired"])
+    return question
 
 
 def leetcode_tasks():
+    text_repairs = list(csv.DictReader(open("lists/text_repairs.csv", encoding="utf-8")))
     rows = []
     for name in ("train", "test"):
         path = hf_hub_download("newfacade/LeetCodeDataset", f"LeetCodeDataset-{name}.jsonl", repo_type="dataset")
@@ -143,13 +155,14 @@ def leetcode_tasks():
                 continue
             call = next(n for n in ast.walk(node.test) if isinstance(n, ast.Call) and getattr(n.func, "id", "") == "candidate")
             args = ", ".join(ast.unparse(a) for a in call.args + [k.value for k in call.keywords])
-            args = re.sub(r"\b(list_node|tree_node)\b", "", args)
+            args = re.sub(r"\b(?:list_node|tree_node)\((.*?)\)", r"\1", args)
             checks.append(["visible" if pieces(args) in examples else "hidden", ast.unparse(node)])
         checks.sort(key=lambda c: c[0] == "hidden")
         question = f"{r['problem_description'].strip()}\n\nUse this starter code:\n```python\n{r['starter_code'].rstrip()}\n```"
-        question = limits.repair(question)  # "1 <= n <= 105" becomes "1 <= n <= 10^5" again
+        question = repaired(f"leetcode/{r['task_id']}", question, text_repairs)
         rules = limits.trusted_rules(question, [code for kind, code in checks if kind == "visible"])
-        checks = [c for c in checks if c[0] == "visible" or not limits.breaks_a_rule(c[1], rules)]
+        checks = [[kind, code] for kind, code in checks  # a hidden test with a forbidden input would punish right programs
+                  if kind == "visible" or not limits.breaks_a_rule(code, rules) and special_rules.allowed(r["task_id"], code)]
         yield dict(id=f"leetcode/{r['task_id']}", source="leetcode", difficulty=r["difficulty"],
                    date=str(r["estimated_date"])[:10], question=question, entry=r["entry_point"],
                    gifts=IMPORTS + r["prompt"], setup="", checks=checks, reference=r["completion"])
@@ -176,13 +189,14 @@ if __name__ == "__main__":
     for old in DATA.glob("tasks_*.jsonl"):
         old.unlink()  # an old task list must never mix with the new one
     every = {t["id"]: t for t in [*mbpp_tasks(), *humaneval_tasks(), *leetcode_tasks()]}
-    trial, bad, out = names("lists/trial.csv"), names("lists/known_bad.csv"), names("lists/leave_out.csv")
+    trial, trial2, bad, out = (names(f"lists/{n}.csv") for n in ("trial", "trial2", "known_bad", "leave_out"))
     short = [i for i, t in every.items() if t["source"] != "leetcode" and usable(t) and i not in {*trial, *bad, *out}]
     rest = [i for i, t in every.items() if t["source"] == "humaneval+" and i not in short]
     for name, ids in {
         "trial": trial,                               # tests the pipeline only, never enters the results
+        "trial2": trial2,                             # the same, with 40 fresh tasks, to repeat Gate 1
         "short": short,                               # MBPP+ and HumanEval+ after cleaning
-        "leetcode": names("lists/leetcode.csv"),      # 500 LeetCode tasks that two people's programs agree on
+        "leetcode": names("lists/leetcode.csv"),      # 492 LeetCode tasks that two people's programs agree on
         "known_bad": bad,                             # tests that we know to be wrong: how much gap can they fake? (H3)
         "humaneval_rest": rest,                       # the other HumanEval+ tasks, only to compare with a published score
     }.items():
