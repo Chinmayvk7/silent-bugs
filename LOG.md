@@ -12,6 +12,8 @@ One entry a day, newest on top. Three lines are enough.
   - `gate1.py` prints the length limit for round 1. The rule is older than any answer: the smallest limit that keeps 95% of the finished
     answers of both models.
   - Big runs may use an H200. Both models always run on the same kind of GPU.
+  - A sleeping laptop cannot kill a long run: `--detach`, one model per command. Modal's own message says that it keeps only the last
+    started function alive, so two models in one detached command could lose one. The bill now stays on the cloud disk too.
   - Not done, because it would change the answers: compressed models, "be brief" in the prompt, a shorter limit for one model only.
 
 ## Day 3
