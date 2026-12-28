@@ -3,3 +3,5 @@ date,service,what,dollars
 2026-12-27,Modal A100-80GB,test / rl,0.08
 2026-12-27,Modal A100-80GB,trial / base,0.32
 2026-12-27,Modal A100-80GB,trial / rl,0.48
+2026-12-28,Modal H200,trial2 / base,0.60
+2026-12-28,Modal H200,trial2 / rl,1.02

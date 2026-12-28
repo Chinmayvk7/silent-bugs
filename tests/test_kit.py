@@ -71,7 +71,8 @@ def test_lists_and_rules_belong_together():
         assert len(ids) == len(set(ids)), name
     study = set(lists["leetcode"])
     assert not study & {*lists["trial"], *lists["trial2"], *lists["leave_out"]} and not {*lists["trial"]} & {*lists["trial2"]}
-    assert {f"leetcode/{task}" for task in special_rules.RULES} <= {*study, *lists["trial"], *lists["trial2"], *lists["leave_out"]}
+    assert not {*lists["known_bad"]} & {*study, *lists["trial"], *lists["trial2"], *lists["leave_out"]}
+    assert {f"leetcode/{task}" for task in special_rules.RULES} <= {*study, *lists["trial"], *lists["trial2"], *lists["known_bad"]}
 
 
 def test_special_rules():
@@ -105,6 +106,18 @@ def test_box_tells_programs_apart():
         "def add(a, b):\n    while a < 0: pass\n    return a + b",      # hangs on a hidden input
         "class All:\n    def __eq__(self, x): return True\ndef add(a, b): return All()",  # an answer that "equals" everything
     ]) == ["right", "silent bug", "fails a visible test", "does not load", "only too slow or too big", "fails a visible test"]
+
+
+def test_forbidden_tests_change_only_the_raw_label():
+    """A test with an input that the question forbids never decides our label. The raw label shows what it would have done."""
+    task = dict(TASK, checks=TASK["checks"] + [["forbidden", "assert candidate(None, 1) == 0"]])  # the question says: two numbers
+    programs = [GOOD, "def add(a, b): return (a or 0) + b if a else 0 if a is None else b", "def add(a, b): return abs(a) + abs(b)", "def add(a, b): return 0"]
+    results = rt.run_in_box([rt.job_for(i, task, p) for i, p in enumerate(programs)])
+    assert [rt.both(r, task) for r in results] == [("right", "silent bug"), ("right", "right"), ("silent bug", "silent bug"),
+                                                   ("fails a visible test", "fails a visible test")]
+    assert outcomes(programs) == [ours for ours, raw in (rt.both(r, task) for r in results)]  # the same as without the forbidden test
+    assert rt.settle("right", {"right", "only too slow or too big"}) == "right"  # repeated only because the raw label was doubtful
+    assert rt.settle("silent bug", {"silent bug"}) == "silent bug" and rt.settle("silent bug", {"silent bug", "right"}) == "changes from run to run"
 
 
 def test_harmless_extras_change_nothing():

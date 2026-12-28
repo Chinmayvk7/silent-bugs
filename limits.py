@@ -2,7 +2,7 @@
 
 Two uses, both in make_tasks.py:
   repair(question)       "1 <= n <= 105" was "1 <= n <= 10^5" before somebody lost the little ^. The model must see the real rule.
-  breaks_a_rule(...)     a hidden test with an input that the question forbids is deleted: it would punish right programs.
+  breaks_a_rule(...)     a hidden test with an input that the question forbids does not count for our label: it would punish right programs.
 
 How we read a rule: we turn the line into one line of Python, and Python checks it on the input of the test.
   "0 <= ai < n"  (with "edges[i] = [ai, bi]")   ->   all(0 <= edges[i][0] < n for i in range(len(edges)))

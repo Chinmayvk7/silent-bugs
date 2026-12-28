@@ -1,13 +1,14 @@
 """Step 1. Download three public task sets, clean them, and turn every task into the same simple record.
 
-A test is VISIBLE if its example stands in the question. All other tests are HIDDEN.
+A test is VISIBLE if its example stands in the question. All other tests are HIDDEN, or FORBIDDEN if their input breaks a rule of the question.
 Which tasks we use was decided before any model answered a question of the study. The names and the reasons are in the folder lists/.
-Run:  uv run make_tasks.py          Writes six files data/tasks_*.jsonl
+Run:  uv run make_tasks.py          Writes nine files data/tasks_*.jsonl
 """
 import ast
 import csv
 import doctest
 import json
+import random
 import re
 import warnings
 from pathlib import Path
@@ -161,8 +162,11 @@ def leetcode_tasks():
         question = f"{r['problem_description'].strip()}\n\nUse this starter code:\n```python\n{r['starter_code'].rstrip()}\n```"
         question = repaired(f"leetcode/{r['task_id']}", question, text_repairs)
         rules = limits.trusted_rules(question, [code for kind, code in checks if kind == "visible"])
-        checks = [[kind, code] for kind, code in checks  # a hidden test with a forbidden input would punish right programs
-                  if kind == "visible" or not limits.breaks_a_rule(code, rules) and special_rules.allowed(r["task_id"], code)]
+        # A hidden test with an input that the question forbids would punish right programs. We keep it, but as a group of its own.
+        # It never decides the verdict. It only shows what we would have measured with the public tests as they are.
+        checks = [["forbidden" if kind == "hidden" and (limits.breaks_a_rule(code, rules) or not special_rules.allowed(r["task_id"], code))
+                   else kind, code] for kind, code in checks]
+        checks.sort(key=lambda c: c[0] == "forbidden")
         yield dict(id=f"leetcode/{r['task_id']}", source="leetcode", difficulty=r["difficulty"],
                    date=str(r["estimated_date"])[:10], question=question, entry=r["entry_point"],
                    gifts=IMPORTS + r["prompt"], setup="", checks=checks, reference=r["completion"])
@@ -174,6 +178,7 @@ def usable(task):
 
 
 def save(name, tasks):
+    assert len({t["id"] for t in tasks}) == len(tasks), f"{name} holds a task twice"
     with open(DATA / name, "w", encoding="utf-8") as f:
         for t in tasks:
             f.write(json.dumps(t) + "\n")
@@ -197,7 +202,16 @@ if __name__ == "__main__":
         "trial2": trial2,                             # the same, with 40 fresh tasks, to repeat Gate 1
         "short": short,                               # MBPP+ and HumanEval+ after cleaning
         "leetcode": names("lists/leetcode.csv"),      # 492 LeetCode tasks that two people's programs agree on
-        "known_bad": bad,                             # tests that we know to be wrong: how much gap can they fake? (H3)
+        "known_bad": bad,                             # tasks with tests that we know to be bad: how much gap can they fake? (H3)
         "humaneval_rest": rest,                       # the other HumanEval+ tasks, only to compare with a published score
     }.items():
+        save(f"tasks_{name}.jsonl", [every[i] for i in ids])
+    # The real run in three portions, because one month of free credit does not pay for all of it. Every task is in exactly one portion.
+    study = names("lists/leetcode.csv")
+    random.Random(20261228).shuffle(study)  # so each half of the LeetCode tasks is a fair sample, even if we have to stop early
+    mbpp, humaneval = ([i for i in short if i.startswith(source)] for source in ("mbpp/", "humaneval/"))
+    extra = list(dict.fromkeys(rest + bad))  # two HumanEval+ tasks stand in both lists
+    portions = {"round1a": humaneval + extra + study[:246], "round1b": study[246:], "round1c": mbpp}
+    assert sorted(sum(portions.values(), [])) == sorted({*short, *study, *rest, *bad})
+    for name, ids in portions.items():
         save(f"tasks_{name}.jsonl", [every[i] for i in ids])

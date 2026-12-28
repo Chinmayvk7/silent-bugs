@@ -2,6 +2,33 @@
 
 One entry a day, newest on top. Three lines are enough.
 
+## Day 5, after the second trial
+- Did: the second trial, 40 fresh tasks, 160 answers per model, both on an H200. **Gate 1 passed, but only just.** Usable: 128 of 160 base answers
+  (exactly 80%) and 154 of 160 RL answers (96%). The base model loses most on LeetCode Medium: 39 of 60 are usable there, for the RL model 54 of 60.
+- Broke, and how I fixed it: our own rules promise a raw result, with the public tests as they are, next to the clean one. But the last repair
+  *deleted* the forbidden tests, so the raw result could not be computed any more. Now they stay, in a group of their own.
+- Next:
+- Decided, and why: after the second trial, before any question of the study was asked. The same for both models.
+  - **Two labels for every answer.** `outcome` ignores the forbidden tests, `raw` counts them. Our own label cannot change: the same tests in the same
+    order, in all 1,062 tasks, and the forbidden ones run last. The eight LeetCode tasks that left the study join the 29 short ones with bad tests. Both
+    models answer them, but only for the raw result.
+  - **What it shows in the trial** (22 of the 40 tasks are LeetCode, and none of them is in the study, so this is no result): our label finds 13 silent bugs
+    for each model. The raw label finds 19 for the base model and 24 for the RL model. The 17 extra ones are right programs that fail only on inputs that the
+    question forbids, in 4 tasks. A perfect reviewer, who approves every right program, would seem to miss 6 of 19 bugs of the base model and 11 of 24 of the
+    RL model. So the raw tests push the gap towards our own prediction, and the cleaning takes that away.
+  - **Repaired texts, checked against LeetCode's own.** 529 of the 530 LeetCode questions that a model can see now have exactly the same powers as the original.
+    This check found three questions with lost powers that we had missed (two in explanations, one in a remark of a task that has left the study) and one
+    repair that was wrong: LeetCode itself writes "1 + i2". All four are corrected.
+  - **Our reading of the answers was checked again.** Three AI readers, who did not know the model, the verdict or our choice, read 40 finished answers drawn at
+    random, 20 per model: the script agrees with them in 40 of 40. We had asked for 38. Among the 20 other lost answers they could still cut a program out of 4, all from
+    the base model. Each of the 4 fails a visible test. So the script is a little too strict, and it does not touch "right" or "silent bug". The rule stays.
+  - **The models lose answers 16 points apart.** So the loss stands next to every result, and we repeat the main number on tasks where both models have usable
+    answers. That was our rule for a near miss. We follow it although the trial passed.
+  - **The real run in three portions.** With the answer lengths of both trials it should cost about $31 on the H200, and about $27 of December's free credit is
+    left. So: `round1a` (all HumanEval+ tasks, the tasks with bad tests, half of LeetCode), `round1b` (the other half), `round1c` (MBPP+, in January). The
+    LeetCode tasks are shuffled first, so each half is a fair sample.
+  - **Length limit:** 16,384 tokens stays. A limit of 12,288 keeps only 93% of the finished RL answers, and our rule asks for 95%.
+
 ## Day 5
 - Did:
 - Broke, and how I fixed it: **Gate 1 failed.** 72% of the base answers and 91% of the RL answers were usable, we need 80% of both.

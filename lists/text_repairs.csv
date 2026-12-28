@@ -8,10 +8,11 @@ leetcode/check-if-number-is-a-sum-of-powers-of-three,1,y == 3x,y == 3^x
 leetcode/check-if-number-is-a-sum-of-powers-of-three,1,12 = 31 + 32,12 = 3^1 + 3^2
 leetcode/check-if-number-is-a-sum-of-powers-of-three,1,91 = 30 + 32 + 34,91 = 3^0 + 3^2 + 3^4
 leetcode/complex-number-multiplication,1,i2 == -1,i^2 == -1
-leetcode/complex-number-multiplication,2,1 + i2,1 + i^2
+leetcode/convert-the-temperature,1,within 10-5 of,within 10^-5 of
 leetcode/count-the-number-of-k-free-subsets,1,24 = 16,2^4 = 16
 leetcode/find-kth-bit-in-nth-binary-string,1,<= 2n - 1,<= 2^n - 1
 leetcode/find-the-maximum-number-of-elements-in-subset,1,"[x, x2, x4, ..., xk/2, xk, xk/2, ..., x4, x2, x]","[x, x^2, x^4, ..., x^(k/2), x^k, x^(k/2), ..., x^4, x^2, x]"
+leetcode/find-the-maximum-number-of-elements-in-subset,1,and 22 == 4,and 2^2 == 4
 leetcode/maximum-xor-product,4,0 <= x < 2n,0 <= x < 2^n
 leetcode/maximum-xor-product,1,"0 <= a, b < 250","0 <= a, b < 2^50"
 leetcode/minimum-operations-to-reduce-an-integer-to-0,1,x == 2i,x == 2^i
@@ -25,6 +26,8 @@ leetcode/minimum-speed-to-arrive-on-time,1,exceed 107,exceed 10^7
 leetcode/minimum-sum-of-squared-difference,9,)2,)^2
 leetcode/minimum-time-to-repair-cars,1,r * n2,r * n^2
 leetcode/number-of-dice-rolls-with-target-sum,1,out of the kn total,out of the k^n total
+leetcode/partition-string-into-minimum-beautiful-substrings,1,integer 51 = 5,integer 5^1 = 5
+leetcode/partition-string-into-minimum-beautiful-substrings,2,integer 50 = 1,integer 5^0 = 1
 leetcode/power-of-four,1,n == 4x,n == 4^x
 leetcode/snakes-and-ladders,7,n2,n^2
 leetcode/sort-transformed-array,1,ax2 + bx,ax^2 + bx

@@ -53,6 +53,8 @@ for name, model in json.load(open("models.json")).items():
     print(f"\n{name}: {model['repo']}  ({len(mine)} answers)")
     for o in OUTCOMES:
         print(f"  {o:<31} {share(sum(r['outcome'] == o for r in mine), len(mine))}{'   lost' if o in LOST else ''}")
+    if any("raw" in r for r in mine):
+        print(f"  {'(silent bug, public tests as is)':<31} {share(sum(r.get('raw') == 'silent bug' for r in mine), len(mine))}   what we would report without cleaning the tests")
     lost[name] = sum(r["outcome"] in LOST for r in mine) / len(mine)
     print(f"  {'FINISHED, AND THE PROGRAM LOADS':<31} {share(1 - lost[name], 1)}   <- Gate 1 needs 80%")
     print(f"  tokens per answer: middle {st.median(tokens):.0f}, average {st.mean(tokens):.0f}, longest {tokens[-1]}")
@@ -92,4 +94,4 @@ if len(lost) == 2 and abs(lost["base"] - lost["rl"]) > 0.1:
 if all(len(v) == 2 for v in kept.values()):  # the rule is older than any answer: the smallest limit that keeps 95% for BOTH models
     limit = next((cap for cap in LIMITS if min(kept[cap]) >= 0.95), LIMITS[-1])
     print(f"LENGTH LIMIT for the next runs, the same for both models: --max-tokens {limit}")
-print("'silent bug' is a raw label here: some of these tests may be wrong. We clean the labels before we count anything.")
+print("'silent bug' is not the final label yet: a test can be allowed and still be wrong. We check every one before we count anything.")

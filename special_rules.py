@@ -1,6 +1,6 @@
 """Some LeetCode questions have a rule that limits.py cannot read, for example "s is a balanced string". Here each one is a small check.
 
-Written by hand, next to the sentence that it comes from. A hidden test that breaks such a rule is deleted, like in limits.py.
+Written by hand, next to the sentence that it comes from. A hidden test that breaks such a rule does not count for our label, like in limits.py.
 """
 import re
 from collections import Counter
