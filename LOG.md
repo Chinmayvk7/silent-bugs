@@ -2,6 +2,15 @@
 
 One entry a day, newest on top. Three lines are enough.
 
+## Day 5, evening
+- Did: published the predictions (`PREDICTIONS.md`), before any question of the study was asked.
+- Next:
+- Decided, and why: three sentences got sharper while the page was written. No result of the study exists yet.
+  - **The extra number for lost answers.** The old wording was "tasks where both models have usable answers". In the second trial that is true for 40 of 40 tasks,
+    so it would filter nothing. New: tasks where neither model lost any of its first 4 answers (17 of 40 in the trial).
+  - **H3 now has a pass mark:** the whole 95% interval of the difference must lie above zero.
+  - **H1 now names a size:** we expect a gap smaller than the 18 points of the closest study with people.
+
 ## Day 5, after the second trial
 - Did: the second trial, 40 fresh tasks, 160 answers per model, both on an H200. **Gate 1 passed, but only just.** Usable: 128 of 160 base answers
   (exactly 80%) and 154 of 160 RL answers (96%). The base model loses most on LeetCode Medium: 39 of 60 are usable there, for the RL model 54 of 60.

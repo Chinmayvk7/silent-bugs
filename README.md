@@ -7,6 +7,8 @@ A *silent bug* is a program that passes every test you can see and is still wron
 We compare two public models that differ only in training: the base model, and the same model after 2,000 steps of
 reinforcement learning on code tests. Both get exactly the same prompt. See `models.json`.
 
+What we expect, and how we decide, was written down before the real run: `PREDICTIONS.md`.
+
 ## Run it, in this order
 
 | Step | Command | What it does |
